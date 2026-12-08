@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee Mug in Blender | Mathias Kiffle</title>
+<meta name="description" content="A 3D coffee mug, saucer and spoon modeled, textured, lit and rendered in Blender.">
+<meta name="theme-color" content="#080b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Coffee Mug in Blender | Mathias Kiffle">
+<meta property="og:description" content="A 3D coffee mug, saucer and spoon modeled, textured, lit and rendered in Blender.">
+<meta property="og:image" content="../assets/img/og-preview.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="../index.html#top"><span class="brand-mark">MK</span><span>Mathias Kiffle</span></a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#work">Work</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#contact">Links</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="crumb" href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+      <div class="eyebrow">Lab 8.0 &middot; 3D Modeling</div>
+      <h1>Coffee Mug in Blender</h1>
+      <p class="lead">A 3D coffee mug, saucer and spoon modeled, textured, lit and rendered in Blender.</p>
+      <dl class="p-meta">
+        <div><dt>Course lab</dt><dd>Lab 8.0</dd></div>
+        <div><dt>Tools</dt><dd>Blender</dd></div>
+        <div><dt>My role</dt><dd>Modeling, materials, lighting, rendering</dd></div>
+        <div><dt>Deliverable</dt><dd>Blender file and 1920 &times; 1080 render</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="p-cover reveal"><div class="frame"><img src="../assets/img/hol8-mug.jpg" alt="Rendered red ceramic coffee mug on a white saucer with a steel spoon on a wood table" data-zoom></div></figure>
+    <div class="p-body">
+      <ul class="p-toc" data-spy><li><a href="#assignment">The assignment</a></li><li><a href="#why">Why a coffee mug</a></li><li><a href="#process">How I built it</a></li><li><a href="#materials">Materials and lighting</a></li><li><a href="#learned">What it shows</a></li><li><a href="#gallery">Gallery</a></li></ul>
+      <div class="p-content">
+        <section id="assignment" class="reveal"><h2>The assignment</h2><p>Lab 8.0 was an introduction to 3D modeling. We had to model an object in Blender, give it materials and lighting, and render a final image.</p></section>
+<section id="why" class="reveal"><h2>Why a coffee mug</h2><p>I picked a mug because it's an everyday object that still needs a lot of the core modeling tools: a hollow body, a wall with real thickness, and a handle that blends into the side.</p></section>
+<section id="process" class="reveal"><h2>How I built it</h2><ul class="list"><li>Started the body from a 32-vertex cylinder and scaled it up on the Z axis to make it taller.</li>
+<li>Used <strong>Inset</strong> on the top face for the wall thickness, then <strong>Extrude</strong> to push the hollow down inside.</li>
+<li>Added loop cuts near the rim, the base and the inside bottom so the edges stay crisp under the <strong>Subdivision Surface</strong> modifier.</li>
+<li>Made the handle from a torus: rotated it 90&deg;, scaled and flattened it, moved it into the side of the mug, joined it, and applied the scale.</li></ul></section>
+<section id="materials" class="reveal"><h2>Materials and lighting</h2><p>The mug has a glossy red ceramic material, the coffee is dark and looks wet, and the saucer is off-white with a steel spoon. The table uses a procedural wood texture: a Wave texture set to Rings, run through a ColorRamp with two browns.</p>
+<p>A strong area light and a weaker fill light light the scene, and a 70mm camera lens keeps the mug from looking stretched.</p></section>
+<section id="learned" class="reveal"><h2>What it shows</h2><p>This one was earlier in the course, but I still like how it came out. It covers the full 3D process from a basic shape to a finished render with materials, lighting and a camera that's set up on purpose.</p></section>
+        <section class="reveal"><h2>Skills this shows</h2><ul class="chips" style="gap:8px"><li>3D modeling</li><li>Materials and shaders</li><li>Procedural textures</li><li>Lighting and camera</li></ul></section>
+      </div>
+    </div>
+    <section class="gallery-wrap" id="gallery">
+      <h2 class="reveal">Gallery</h2>
+      <div class="gallery"><figure class="reveal full"><div class="shot"><img src="../assets/img/hol8-mug.jpg" alt="Final render" loading="lazy" data-zoom></div><figcaption>Final render</figcaption></figure></div>
+    </section>
+  </div>
+  <nav class="p-next" aria-label="Next project">
+    <div class="wrap"><a href="state-of-cybersecurity.html"><div><small>Next project</small><strong>The State of Cybersecurity</strong></div><span class="arrow"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Mathias Kiffle &middot; Digital Media Portfolio</span>
+    <a href="../index.html#top">Back to top &uarr;</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

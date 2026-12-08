@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NetGuard | Mathias Kiffle</title>
+<meta name="description" content="A mobile app concept that works like a personal cybersecurity dashboard, designed and prototyped in Figma.">
+<meta name="theme-color" content="#080b14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NetGuard | Mathias Kiffle">
+<meta property="og:description" content="A mobile app concept that works like a personal cybersecurity dashboard, designed and prototyped in Figma.">
+<meta property="og:image" content="../assets/img/og-preview.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main">
+    <a class="brand" href="../index.html#top"><span class="brand-mark">MK</span><span>Mathias Kiffle</span></a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="../index.html#work">Work</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#contact">Links</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main">
+  <section class="p-hero">
+    <div class="wrap">
+      <a class="crumb" href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg> All projects</a>
+      <div class="eyebrow">Lab 11.0 &middot; Figma Design &amp; Prototype</div>
+      <h1>NetGuard</h1>
+      <p class="lead">A mobile app concept that works like a personal cybersecurity dashboard, designed and prototyped in Figma.</p>
+      <dl class="p-meta">
+        <div><dt>Course lab</dt><dd>Lab 11.0</dd></div>
+        <div><dt>Tools</dt><dd>Figma (Auto Layout, components, variables, prototyping)</dd></div>
+        <div><dt>My role</dt><dd>Concept, UI design, prototype</dd></div>
+        <div><dt>Deliverable</dt><dd>Figma file and clickable prototype (iPhone 14, 390 &times; 844)</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div class="wrap">
+    <figure class="p-cover reveal"><div class="frame"><img src="../assets/img/thumb-hol11.jpg" alt="Three NetGuard app screens: Security Scan, Home Dashboard and Threat Center" data-zoom></div></figure>
+    <div class="p-body">
+      <ul class="p-toc" data-spy><li><a href="#assignment">The assignment</a></li><li><a href="#concept">The idea</a></li><li><a href="#design">Design decisions</a></li><li><a href="#prototype">How the prototype works</a></li><li><a href="#learned">What I took away</a></li><li><a href="#gallery">Gallery</a></li></ul>
+      <div class="p-content">
+        <section id="assignment" class="reveal"><h2>The assignment</h2><p>For Lab 11.0 we designed an app in Figma and turned it into a working, clickable prototype.</p></section>
+<section id="concept" class="reveal"><h2>The idea</h2><p>NetGuard is a phone app that acts as a simple security dashboard. You can see your security score, run a scan, check which devices on your Wi-Fi are covered, and look through any warnings.</p>
+<p>I picked this because most people have a bunch of devices on their home Wi-Fi, like phones, laptops and TVs, but there's no easy way to tell if you're actually safe.</p></section>
+<section id="design" class="reveal"><h2>Design decisions</h2><ul class="list"><li><strong>Dark navy background</strong> so it feels technical but still calm, and the status colors stand out.</li>
+<li><strong>Status colors with meaning:</strong> green is safe, blue is for small things, amber is a medium warning, and red is only for serious threats. Every color also has a label and an icon, so you don't have to rely on color alone.</li>
+<li><strong>One font, Inter,</strong> with set text styles for titles, headings, body text and captions.</li>
+<li><strong>Auto Layout</strong> for the cards and spacing so everything lines up the same way.</li>
+<li><strong>Reusable components and variables:</strong> buttons, cards, toggles and the bottom menu are components with variants, and the colors are saved as variables on a separate Design System page.</li></ul></section>
+<section id="prototype" class="reveal"><h2>How the prototype works</h2><p>The prototype covers 5 main screens plus scan states, overlays and a signed-out screen.</p>
+<ul class="list"><li>The bottom menu links all five screens, and every inner screen has a back button to the dashboard.</li>
+<li>Tapping <strong>Run Scan</strong> makes the progress climb from 34% to 78% on its own (After Delay + Smart Animate), then a results screen shows up.</li>
+<li>Tapping a device or an alert opens a details overlay.</li>
+<li><strong>Add Device</strong> opens a panel and shows a confirmation when you're done.</li>
+<li>The switches in Settings actually toggle, and Log Out asks you to confirm first.</li></ul>
+<div class="links"><a class="btn btn-primary" href="https://www.figma.com/proto/2U5qRZcElt0RgC9Ds1a8JK/NetGuard-%E2%80%93-Mathias-Kiffle-HoL-11.0?node-id=2-920&starting-point-node-id=2%3A920&scaling=scale-down" target="_blank" rel="noopener">Try the prototype <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn btn-ghost" href="https://www.figma.com/design/2U5qRZcElt0RgC9Ds1a8JK/NetGuard-%E2%80%93-Mathias-Kiffle-HoL-11.0" target="_blank" rel="noopener">Open the Figma file <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+<section id="learned" class="reveal"><h2>What I took away</h2><p>The biggest thing was seeing how much a design system helps. Since the buttons, cards and colors are all components and variables, the screens stay consistent without me fixing each one by hand. Pairing every status color with a label and icon also made me think about people who can't tell colors apart.</p></section>
+        <section class="reveal"><h2>Skills this shows</h2><ul class="chips" style="gap:8px"><li>UI design</li><li>Design systems</li><li>Interactive prototyping</li><li>Accessible color use</li></ul></section>
+      </div>
+    </div>
+    <section class="gallery-wrap" id="gallery">
+      <h2 class="reveal">Gallery</h2>
+      <div class="gallery phones"><figure class="reveal"><div class="shot"><img src="../assets/img/hol11-01-home.jpg" alt="01 Home Dashboard" loading="lazy" data-zoom></div><figcaption>01 Home Dashboard</figcaption></figure><figure class="reveal"><div class="shot"><img src="../assets/img/hol11-02-scan.jpg" alt="02 Security Scan" loading="lazy" data-zoom></div><figcaption>02 Security Scan</figcaption></figure><figure class="reveal"><div class="shot"><img src="../assets/img/hol11-03-devices.jpg" alt="03 Device Protection" loading="lazy" data-zoom></div><figcaption>03 Device Protection</figcaption></figure><figure class="reveal"><div class="shot"><img src="../assets/img/hol11-04-threats.jpg" alt="04 Threat Center" loading="lazy" data-zoom></div><figcaption>04 Threat Center</figcaption></figure><figure class="reveal"><div class="shot"><img src="../assets/img/hol11-05-profile.jpg" alt="05 Profile &amp;amp; Settings" loading="lazy" data-zoom></div><figcaption>05 Profile &amp; Settings</figcaption></figure><figure class="reveal full"><div class="shot"><img src="../assets/img/hol11-prototype.jpg" alt="Prototype connections in Figma, with annotations and scan-flow states" loading="lazy" data-zoom></div><figcaption>Prototype connections in Figma, with annotations and scan-flow states</figcaption></figure></div>
+    </section>
+  </div>
+  <nav class="p-next" aria-label="Next project">
+    <div class="wrap"><a href="more-than-a-uniform.html"><div><small>Next project</small><strong>More Than a Uniform</strong></div><span class="arrow"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a></div>
+  </nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Mathias Kiffle &middot; Digital Media Portfolio</span>
+    <a href="../index.html#top">Back to top &uarr;</a>
+  </div>
+</footer>
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
